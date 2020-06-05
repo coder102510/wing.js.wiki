@@ -4,7 +4,7 @@
 ### They can: run slideshows, hide/show elements, modify the DOM, create SPAs, initiate data, create tooltips, and much much more!
 
 Basic Webpage:
-`
+```html
 <!doctype html>
 <html>
   <head>
@@ -55,4 +55,4 @@ Basic Webpage:
     </script>
   </body>
 </html>
-`
+```
