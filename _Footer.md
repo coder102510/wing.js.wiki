@@ -1,3 +1,3 @@
 ```html
-&copy; Copyright Eshanth B.G.
+(c) Copyright Eshanth B.G.
 ```
