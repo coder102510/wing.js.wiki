@@ -1,7 +1,20 @@
 ## wing.js css
 #### Today we will talk about wing.js with css.
 ***
-#### wing.applyClass()
+#### wing.CSS.applyClass()
 _syntax:_
-`
+`wing.CSS.applyClass("p", "democlass")` \
+_parameters:__element:_element to put the `class` parameter on, \
+                      _class:_ class to add
+#### wing.CSS.applyClass()
+_syntax:_
+`wing.CSS.applyClass("p", "democlass")` \
+_parameters:__element:_element to remove the `class` parameter from, \
+                      _class:_ class to remove
+#### wing.CSS.toggleClass()
+_syntax:_
+`wing.CSS.applyClass("p", "democlass", "democlass2")` \
+_parameters:__element:_element to put the `class` parameter on, \
+                      _class:_ one of two classes to toggle from \ 
+                      _class1:_ one of two classes to toggle from  
 
