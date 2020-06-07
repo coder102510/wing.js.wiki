@@ -22,5 +22,6 @@ wing.CSS.toggleClass("p", "democlass", "democlass2")
 ```
 _parameters:__element:_element to put the `class` parameter on, \
                       _class:_ one of two classes to toggle from \ 
-                      _class1:_ one of two classes to toggle from  
+                      _class1:_ one of two classes to toggle from
+***  
 
