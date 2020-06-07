@@ -1,21 +1,21 @@
 ## wing.js hide/show/toggleShow 
 ### Today we will talk about the hide(), show(), and toggleShow() functions in wing.js.
 *** 
-#### wing.DOM.hide()
+#### wing.View.hide()
 _syntax:_
 ```javascript
-wing.DOM.hide("p")
+wing.View.hide("p")
 ```
 _parameters:_ _element:_ defines which element to hide
-#### wing.DOM.show()
+#### wing.View.show()
 _syntax:_
 ```javascript
-wing.DOM.show("p")
+wing.View.show("p")
 ```
 _parameters:_ _element:_ defines which element to show 
-#### wing.DOM.toggleShow()
+#### wing.View.toggleShow()
 _syntax:_
 ```javascript
-wing.DOM.toggleShow("p")
+wing.View.toggleShow("p")
 ```
 _parameters:_ _element:_ defines which element to toggle between hide and show 
