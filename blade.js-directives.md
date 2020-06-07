@@ -25,5 +25,5 @@ The blade-init directive works like this:
     {{random}}
   </div>
 </div>
-```html
+```
 ***
