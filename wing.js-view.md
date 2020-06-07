@@ -19,3 +19,4 @@ _syntax:_
 wing.View.toggleShow("p")
 ```
 _parameters:_ _element:_ defines which element to toggle between hide and show 
+***
