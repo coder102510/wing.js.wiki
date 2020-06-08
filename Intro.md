@@ -1,5 +1,5 @@
 ## Welcome to the wing.js/wing.css/blade.js tutorial! Here you will learn about blade.js, wing.js, and wing.css! 
-### Both are modern micro JS libraries/frameworks and wing.css.  
+### Both JS libraies are modern micro JS libraries/frameworks and wing.css is a CSS framework.  
 ***
 ### They can: run slideshows, hide/show elements, modify the DOM, create SPAs, initiate data, create tooltips, and much much more!
 
