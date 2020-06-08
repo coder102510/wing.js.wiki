@@ -6,21 +6,21 @@ _syntax:_
 ```javascript
 wing.CSS.applyClass("p", "democlass")
 ``` 
-_parameters:__element:_element to put the `class` parameter on, \
+_parameters:_ _element:_ element to put the `class` parameter on, \
                       _class:_ class to add
 #### wing.CSS.detachClass()
 _syntax:_
 ```javascript
 wing.CSS.detachClass("p", "democlass")
 ```
-_parameters:__element:_element to remove the `class` parameter from, \
+_parameters:_ _element:_ element to remove the `class` parameter from, \
                       _class:_ class to remove
 #### wing.CSS.toggleClass()
 _syntax:_
 ```javascript
 wing.CSS.toggleClass("p", "democlass", "democlass2")
 ```
-_parameters:__element:_element to put the `class` parameter on, \
+_parameters:_ _element:_ element to put the `class` parameter on, \
                       _class:_ one of two classes to toggle from \ 
                       _class1:_ one of two classes to toggle from
 ***  
