@@ -22,7 +22,7 @@ The blade-init directive works like this:
 ```html
 <div blade-app>
   <div blade-init="key='random';value='random.text'">
-    {{random}}
+    ${random}
   </div>
 </div>
 ```
