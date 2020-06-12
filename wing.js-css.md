@@ -4,21 +4,21 @@
 #### wing.CSS.applyClass()
 _syntax:_
 ```javascript
-wing.CSS.applyClass("p", "democlass")
+wing.CSS.applyClass(Wing("p")[0], "democlass")
 ``` 
 _parameters:_ _element:_ element to put the `class` parameter on, \
                       _class:_ class to add
 #### wing.CSS.detachClass()
 _syntax:_
 ```javascript
-wing.CSS.detachClass("p", "democlass")
+wing.CSS.detachClass(Wing("p")[0], "democlass")
 ```
 _parameters:_ _element:_ element to remove the `class` parameter from, \
                       _class:_ class to remove
 #### wing.CSS.toggleClass()
 _syntax:_
 ```javascript
-wing.CSS.toggleClass("p", "democlass", "democlass2")
+wing.CSS.toggleClass(Wing("p")[0], "democlass", "democlass2")
 ```
 _parameters:_ _element:_ element to put the `class` parameter on, \
                       _class:_ one of two classes to toggle from \ 
